@@ -1,4 +1,4 @@
-# Pizza Ordering, Billing & Sales Analytics
+# Pizza Ordering & Sales Analytics
 
 ## Project Overview
 
